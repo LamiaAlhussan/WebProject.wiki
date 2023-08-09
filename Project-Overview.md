@@ -1,0 +1,2 @@
+#### Project Overview:
+###### "Coupon 4 You" is a web application developed as part of a comprehensive web application development course. The aim of this project is to create a platform where users can conveniently access and utilize promotional codes for a plethora of online stores and applications. The application is built using a stack of cutting-edge technologies including Express, Node.js, MongoDB, EJS, JavaScript, and CSS, resulting in a robust and responsive user interface.
