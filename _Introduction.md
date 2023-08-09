@@ -1,0 +1,4 @@
+#### Introduction:
+###### The "Coupon 4 You" web application, a project of the Web Application Development course, simplifies online shopping by providing an intuitive platform for users to access and utilize promo codes. With a user-friendly interface, visitors can explore and copy coupons from a variety of online stores and apps. The website also offers efficient search functionality for pinpointing specific company coupons.
+
+###### Administrators are empowered to curate the coupon collection, with features for adding, editing, and deleting coupons. Accessible only to authorized administrators. This report outlines the design, development, and technical aspects of "Coupon 4 You," highlighting its role in enhancing the shopping experience and simplifying coupon management.
